@@ -11,14 +11,17 @@ The landing page will have four buttons.
 
 ### Can I Vote?
 This page will ask the user for:
-* Name  
+* Name
+
 And will return a list of selectable addresses from the Board of Elections voter registration data.
 The user will select their address. This will pull back their voter registration information. Two things can then happen:
 1. User is Registered to Vote
 2. User is NOT registered to Vote
+
 For case 1, the user will be directed to:
 * Where & When Can I Vote?
-* Who are the Candidates?  
+* Who are the Candidates?
+
 For case 2, the user will be directed to:
 * Information about eligibility
 * Information about how to register to vote
