@@ -16,10 +16,15 @@ And will return a list of selectable addresses from the Board of Elections voter
 The user will select their address. This will pull back their voter registration information. Two things can then happen:
 1. User is Registered to Vote
 2. User is NOT registered to Vote
+For case 1, the user will be directed to:
+* Where & When Can I Vote?
+* Who are the Candidates?
+For case 2, the user will be directed to:
+* Information about eligibility
+* Information about how to register to vote
 
-The web app needs to have search functionality that allows the user to enter their name (first, last) and return a list of addresses from the NC Voter Registration database. The user will then be able to select their address (or a "My address is not listed" type of option) and then get a return of data that includes their voter registration status (e.g. "ACTIVE"). If the user record shows a status other than active, the application should return an instruction set (or a link to an instruction set) on how to register.
+### Where & When Can I Vote?
 
-This information should somehow be tied to the map of the county where the user is registered to vote.
 
 # Project Resources
 
