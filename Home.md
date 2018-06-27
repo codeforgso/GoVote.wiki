@@ -1,5 +1,15 @@
 Welcome to the GoVote wiki!
 
+# Project Resources
+
+## People
+The project lead is [Sagar](https://github.com/SagarMishra). The tech leads are [Blake](https://github.com/BlakeGuilloud) and [Schaffer](https://github.com/SchaeStewart)--they review contributions and manage the repo. The contributors are [you](https://github.com/codeforgso/GoVote/blob/dev/.github/CONTRIBUTING.md)!
+
+## Data Sources
+Voter Registration data is from the NC Board of Elections [FTP Site](https://dl.ncsbe.gov/)  
+The [City Council](http://data-greensboro.opendata.arcgis.com/datasets/829c58aaaf0c4bf0b59f93bfe3cb4c13_3) 
+and [County Commissioner](http://data-greensboro.opendata.arcgis.com/datasets/1b60f15bb4dc4d8f96bd4831a8fbf063_5) map data come from the [Greensboro Open Data Portal](http://data-greensboro.opendata.arcgis.com/)
+
 # Design
 ## MVP
 ### Landing Page
@@ -61,13 +71,3 @@ This page will also include a "Report Incorrect Information" link to a form. Thi
 * What information is incorrect
 * The correct information
 * A source cited for the correct information
-
-# Project Resources
-
-## People
-The project lead is [Sagar](https://github.com/SagarMishra). The tech leads are [Blake](https://github.com/BlakeGuilloud) and [Schaffer](https://github.com/SchaeStewart)--they review contributions and manage the repo. The contributors are [you](https://github.com/codeforgso/GoVote/blob/dev/.github/CONTRIBUTING.md)!
-
-## Data Sources
-Voter Registration data is from the NC Board of Elections [FTP Site](https://dl.ncsbe.gov/)  
-The [City Council](http://data-greensboro.opendata.arcgis.com/datasets/829c58aaaf0c4bf0b59f93bfe3cb4c13_3) 
-and [County Commissioner](http://data-greensboro.opendata.arcgis.com/datasets/1b60f15bb4dc4d8f96bd4831a8fbf063_5) map data come from the [Greensboro Open Data Portal](http://data-greensboro.opendata.arcgis.com/)
